@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-competitive-intel",
+  "version": "1.0.0",
+  "description": "Track competitor pricing, reviews, and product listings across Amazon and Google Shopping",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "start": "node src/pipeline.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "author": "Jesse Eldridge <dev@junipr.io>",
+  "license": "MIT"
+}
